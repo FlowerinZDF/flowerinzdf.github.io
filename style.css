@@ -15,3 +15,11 @@
   .prize{display:block;margin:3px 0 0}
   .paper h3{overflow-wrap:anywhere}
 }
+
+.name-zh{display:inline-block;white-space:nowrap;font-weight:500;letter-spacing:.04em;color:var(--muted);margin-left:.2em}
+.brand .name-zh{font-size:14px}
+.profile-name{line-height:1.4;margin-bottom:7px}
+.profile-name .name-zh{font-size:16px}
+@media(max-width:375px){
+  .profile-name .name-zh{display:block;margin:2px 0 0;font-size:15px}
+}
